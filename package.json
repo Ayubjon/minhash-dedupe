@@ -1,0 +1,41 @@
+{
+  "name": "minhash-dedupe",
+  "version": "1.0.0",
+  "description": "Zero-dependency MinHash + LSH near-duplicate detector for LLM datasets (JSONL / text). Clean fine-tuning and RAG data locally — no embeddings, no API keys.",
+  "type": "module",
+  "bin": {
+    "minhash-dedupe": "bin/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "minhash",
+    "lsh",
+    "deduplication",
+    "near-duplicate",
+    "jaccard",
+    "simhash",
+    "llm",
+    "dataset",
+    "fine-tuning",
+    "rag",
+    "jsonl"
+  ],
+  "license": "MIT",
+  "author": "Ayubjon",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayubjon/minhash-dedupe.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "bin"
+  ]
+}
